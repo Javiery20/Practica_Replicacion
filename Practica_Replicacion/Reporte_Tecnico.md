@@ -2,12 +2,13 @@
 
 ## Portada
 
-- **Institución:** *[Agregar nombre de la institución]*
-- **Asignatura:** Administración de Bases de Datos
+- **Institución:** ITMA II
+- **Asignatura:** Fundamentos en ING. de Software
 - **Nombre de la práctica:** Replicación de Bases de Datos (Arquitectura Maestro–Esclavo)
-- **Integrantes:** *[Agregar nombres de los integrantes]*
-- **Fecha:** *[Agregar fecha de entrega]*
-- **Repositorio:** `https://github.com/Javiery20/Practica_Replicacion`
+- **Integrantes:** Franco Molina Javier
+Castañeda Mesa Kevin
+- **Fecha:** 09/12/2026
+- **Repositorio:** https://github.com/Javiery20/Practica_Replicacion.git
 
 ---
 
@@ -176,9 +177,8 @@ relay_log = relay-bin
 
 | Captura | Descripción | Enlace en GitHub |
 |---|---|---|
-| `B1.png` | Configuración de `server_id=2` y `relay_log` en el Esclavo | https://github.com/Javiery20/Practica_Replicacion/blob/main/Practica_Replicacion/Evidencias/configuracion/B1.png |
-| `B2.png` | Verificación de variables `server_id` y `relay_log` en el Esclavo | https://github.com/Javiery20/Practica_Replicacion/blob/main/Practica_Replicacion/Evidencias/configuracion/B2.png |
-
+| `B1.png` | Configuración de `server_id=2` y `relay_log` en el Esclavo | ![Evidencia B1 - Configuración](https://github.com/Javiery20/Practica_Replicacion/blob/main/Practica_Replicacion/Evidencias/configuracion/B1.png?raw=true) |
+| `B2.png` | Verificación de variables `server_id` y `relay_log` en el Esclavo | ![Evidencia B2 - Configuración](https://github.com/Javiery20/Practica_Replicacion/blob/main/Practica_Replicacion/Evidencias/configuracion/B2.png?raw=true)
 ---
 
 ## Implementación
